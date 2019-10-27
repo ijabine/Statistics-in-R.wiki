@@ -1,6 +1,4 @@
-Welcome to the Statistics-in-R wiki!
-
-### Distribution	p	q	d	r
+Distribution	p	q	d	r
 Beta	pbeta	qbeta	dbeta	rbeta
 Binomial	pbinom	qbinom	dbinom	rbinom
 Cauchy	pcauchy	qcauchy	dcauchy	rcauchy
